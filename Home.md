@@ -1,1 +1,1 @@
-Welcome to the diamondsquare.js wiki!
+To do.
